@@ -15,7 +15,7 @@ cascade:
     list: never
 ---
 
-<img src="/images/research.png" alt="Brandon in the PET lab" style="width:100%;border-radius:12px;">
+<img src="/images/research-square.jpg" alt="Brandon in the PET lab" style="width:100%;border-radius:12px;">
 
 <div class="hero-line">Building the future of nuclear medical imaging</div>
 <div class="hero-sub">Low-dose, high-precision, organ-targeted PET.</div>
@@ -36,7 +36,7 @@ cascade:
 <details class="more">
 <summary>More about my work</summary>
 
-PET scans let doctors see what's happening inside the body at the level of metabolism — where cells are unusually active, as many cancers are. Conventional whole-body scanners are large and use a relatively high radiation dose, so my work focuses on smaller, organ-targeted systems that can image at a fraction of that dose.
+PET scans let clinicians measure metabolic and physiological processes in the body — to detect and monitor disease, and to measure how it responds to treatment. Conventional whole-body scanners are large and use a relatively high radiation dose, so my work focuses on smaller, organ-targeted systems that can image at a fraction of that dose.
 
 My research spans the development of novel <b>PET imaging systems, solid-state imaging sensors,</b> and <b>advanced reconstruction algorithms</b> for clinical applications. I'm particularly proud of my role in the development and commercialization of the <a href="https://www.radialis.com" target="_blank">Radialis PET Imager</a>, an organ-targeted PET device used for the detection and management of diseases ranging from breast cancer to Alzheimer's.
 
