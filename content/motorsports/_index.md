@@ -15,9 +15,7 @@ cascade:
     list: never
 ---
 
-<img src="/images/hero-pg-night.jpg" alt="Physical Graffiti at night" style="width:100%;border-radius:12px;">
-
-<div class="hero-line">Physics and engineering mapped onto motorsports.</div>
+<div class="tcard hero wide"><div class="photo" style="background-image:url('/images/hero-pg-night.jpg')"><div class="name"><b>Physics and engineering mapped onto motorsports.</b></div></div></div>
 
 <div class="section-label">The garage</div>
 
