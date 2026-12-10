@@ -730,3 +730,5 @@ details.more[open] summary { margin-bottom: .8rem; }
 .tcard .dots { position: absolute; top: 12px; left: 12px; display: flex; gap: 5px; }
 .tcard .dots i { width: 6px; height: 6px; border-radius: 50%; background: rgba(255,255,255,.45); transition: background .2s, transform .2s; }
 .tcard .dots i.on { background: #fff; transform: scale(1.25); }
+.tcard .stat.fact { text-align: center; padding: 14px; }
+.tcard .stat.fact div { font-size: 1.2em; font-weight: 800; letter-spacing: .01em; }
