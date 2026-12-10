@@ -44,10 +44,19 @@ I love stick-shift racing for its unique challenges — leaving with your left l
 
 <script>
 document.querySelectorAll('.tcard .slides').forEach(function(sl){
-  var dots=sl.parentNode.querySelectorAll('.dots i');
-  sl.addEventListener('scroll',function(){
-    var k=Math.round(sl.scrollLeft/sl.clientWidth);
+  var n=sl.children.length; if(n<2) return;
+  var ph=sl.parentNode, dots=ph.querySelectorAll('.dots i');
+  var cnt=document.createElement('span'); cnt.className='count'; cnt.textContent='1 / '+n; ph.appendChild(cnt);
+  function mk(cls,dir,lab){var b=document.createElement('button');b.className='nav '+cls;b.setAttribute('aria-label',lab);b.innerHTML=dir>0?'&#8250;':'&#8249;';
+    b.addEventListener('click',function(e){e.preventDefault();sl.scrollBy({left:dir*sl.clientWidth,behavior:'smooth'});});ph.appendChild(b);return b;}
+  var prev=mk('prev',-1,'Previous photo'), next=mk('next',1,'Next photo');
+  function upd(){var k=Math.round(sl.scrollLeft/sl.clientWidth);
     dots.forEach(function(d,j){d.classList.toggle('on',j===k);});
-  },{passive:true});
+    cnt.textContent=(k+1)+' / '+n; prev.classList.toggle('off',k===0); next.classList.toggle('off',k===n-1);}
+  sl.addEventListener('scroll',upd,{passive:true}); upd();
+  if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){io.disconnect();
+      setTimeout(function(){sl.classList.add('nudge');},400);}});},{threshold:0.5});
+    io.observe(sl);}
 });
 </script>
