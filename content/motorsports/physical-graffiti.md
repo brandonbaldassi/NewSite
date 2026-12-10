@@ -55,4 +55,6 @@ _build:
 
 <div class="pg-end">End</div>
 
+<p class="pg-credit">Photography by Evan — <a href="https://www.instagram.com/chasingrims/" target="_blank">@chasingrims</a></p>
+
 <div class="cta-row"><a class="cta-button secondary" href="/motorsports/">← Back to Motorsports</a></div>

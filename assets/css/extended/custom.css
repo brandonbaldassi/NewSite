@@ -766,3 +766,4 @@ a.home-card .go { font-size: .9em; font-weight: 600; opacity: .9; }
 .pg-end { text-align: center; letter-spacing: .4em; text-transform: uppercase; opacity: .6; margin: 2.5rem 0 1rem; font-weight: 700; }
 blockquote.quote { border-left: 3px solid var(--border); margin: 0 0 1.2rem; padding: 4px 0 4px 14px; font-style: italic; }
 blockquote.quote cite { display: block; font-style: normal; font-size: .85em; opacity: .7; margin-top: 4px; }
+.pg-credit { text-align: center; font-size: .85em; opacity: .75; margin: 0 0 1rem; }
