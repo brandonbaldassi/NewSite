@@ -17,13 +17,11 @@ cascade:
 
 <img src="/images/DSC07909.jpg" alt="Nova at night" style="width:100%;border-radius:12px;">
 
-<div class="hero-line">Scientist by day.<br>Stick-shift racer by night.</div>
-
 <div class="chips"><span class="chip">Designed</span><span class="chip">Machined</span><span class="chip">Built</span><span class="chip">Driven</span><span class="chip">H-pattern only</span></div>
 
 <div class="section-label">The garage</div>
 
-<div class="tcard"><div class="photo" style="background-image:url('/images/IMG_9572.jpeg')"><span class="badge">Street car</span><div class="name"><b>Physical Graffiti</b><span>1970 Chevy Nova</span></div></div><div class="stats"><div class="stat "><small>Engine</small><div>Twin-turbo LS</div></div><div class="stat "><small>Fuel</small><div>Methanol</div></div><div class="stat "><small>Trans</small><div>4-speed dog box</div></div><div class="stat "><small>Weight</small><div><span class="tbd">to fill</span></div></div><div class="stat wide highlight"><small>807 Street Car Record</small><div>8.640 @ 160.33 mph</div></div></div><div class="foot"><a href="https://youtu.be/A46h7Ks5IqY" target="_blank">Watch the build →</a></div></div>
+<div class="tcard"><div class="photo swipe"><div class="slides"><img src="/images/cars/physical-graffiti/pg-exterior-garage.jpg" alt="Physical Graffiti Nova in the shop" loading="lazy"><img src="/images/cars/physical-graffiti/pg-engine-overall.jpg" alt="Twin-turbo LS7 engine bay" loading="lazy"><img src="/images/cars/physical-graffiti/pg-cockpit-pov.jpg" alt="Driver's view with digital dash" loading="lazy"></div><div class="dots"><i class="on"></i><i></i><i></i></div><span class="badge">Street car</span><div class="name"><b>Physical Graffiti</b><span>1970 Chevy Nova</span></div></div><div class="stats"><div class="stat"><small>Class</small><div>Street Stick</div></div><div class="stat"><small>Trans</small><div>4-speed dog box</div></div><div class="stat wide"><small>Engine</small><div>Twin-turbo LS7</div></div><div class="stat wide highlight"><small>807 Street Car Record</small><div>8.640 @ 160.33 mph</div></div><div class="stat wide"><small>Fun fact</small><div><span class="tbd">to come</span></div></div></div><div class="foot"><a href="https://youtu.be/A46h7Ks5IqY" target="_blank">Watch the build →</a></div></div>
 <div class="tcard"><div class="photo" style="background-image:url('/images/cropped_crush.png')"><span class="badge">In progress</span><div class="name"><b>CRUSH</b><span>1969 Chevy Nova · Outlaw Stick Shift</span></div></div><div class="stats"><div class="stat "><small>Engine</small><div>Billet SBC</div></div><div class="stat "><small>Power adder</small><div>Nitrous</div></div><div class="stat "><small>Trans</small><div><span class="tbd">to fill</span></div></div><div class="stat "><small>Target</small><div><span class="tbd">to fill</span></div></div><div class="stat wide"><small>Best ET</small><div><span class="tbd">to fill</span></div></div></div><div class="foot"><a href="https://youtu.be/311_VU5GYP0" target="_blank">Watch →</a></div></div>
 <div class="tcard"><div class="photo" style="background-image:url('/images/thumbnail.jpg')"><span class="badge">In progress</span><div class="name"><b>Volvo Wagon</b><span>Volvo · rendering coming</span></div></div><div class="stats"><div class="stat "><small>Engine</small><div>Twin-turbo V8</div></div><div class="stat "><small>Trans</small><div>8HP automatic</div></div><div class="stat wide"><small>Purpose</small><div><span class="tbd">to fill</span></div></div></div><div class="foot">Rendering to come</div></div>
 <div class="tcard"><div class="photo" style="background-image:url('/images/nova_cutaway.png')"><span class="badge">R&amp;D</span><div class="name"><b>Parts &amp; R&amp;D</b><span>Designed and machined in my shop</span></div></div><div class="stats"><div class="stat "><small>Shift-cut handle</small><div>Force-sensing</div></div><div class="stat "><small>Trigger collar</small><div>Driveshaft speed</div></div><div class="stat wide"><small>Built with</small><div>CAD · CNC · test data</div></div></div><div class="foot">More soon</div></div>
@@ -43,3 +41,13 @@ I document the whole process honestly, the experiments that work and the ones th
 </details>
 
 <div class="cta-row"><a class="cta-button secondary" href="/contact/">Let's work together</a></div>
+
+<script>
+document.querySelectorAll('.tcard .slides').forEach(function(sl){
+  var dots=sl.parentNode.querySelectorAll('.dots i');
+  sl.addEventListener('scroll',function(){
+    var k=Math.round(sl.scrollLeft/sl.clientWidth);
+    dots.forEach(function(d,j){d.classList.toggle('on',j===k);});
+  },{passive:true});
+});
+</script>

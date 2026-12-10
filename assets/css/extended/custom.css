@@ -720,3 +720,13 @@ details.more { border: 1px solid var(--border); border-radius: 12px; padding: 12
 details.more summary { cursor: pointer; font-weight: 700; }
 details.more[open] summary { margin-bottom: .8rem; }
 .hero-sub { text-align: center; font-size: 1.05em; opacity: .8; margin: -.3rem 0 2rem; }
+
+/* swipeable photos on trading cards */
+.tcard .photo.swipe { background: #111; }
+.tcard .slides { display: flex; height: 100%; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+.tcard .slides::-webkit-scrollbar { display: none; }
+.tcard .slides img { flex: 0 0 100%; width: 100%; height: 100%; object-fit: cover; scroll-snap-align: start; margin: 0 !important; border-radius: 0 !important; }
+.tcard .photo .name, .tcard .photo .badge, .tcard .dots { pointer-events: none; }
+.tcard .dots { position: absolute; top: 12px; left: 12px; display: flex; gap: 5px; }
+.tcard .dots i { width: 6px; height: 6px; border-radius: 50%; background: rgba(255,255,255,.45); transition: background .2s, transform .2s; }
+.tcard .dots i.on { background: #fff; transform: scale(1.25); }
