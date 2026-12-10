@@ -14,9 +14,11 @@ cascade:
     list: never
 ---
 
+<img src="/images/_DSF7906.png" alt="Coaching" style="width:100%;border-radius:12px;">
+
 <div class="hero-line">Solving athletic problems</div>
 
-My passion for health and performance is centred on helping people solve their athletic problems and become more capable and resilient through training. My coaching focuses on education: performance, injury prevention and recovery, and training for life.
+My passion for health and performance is centred on helping people become more capable and resilient through training. My coaching focuses on education: performance, injury prevention and recovery, and training for life.
 
 <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; margin-bottom: 20px;">
   <iframe src="https://www.youtube.com/embed/v0XDF9KyZ08?si=DCx8YejoZwBriOc2"
