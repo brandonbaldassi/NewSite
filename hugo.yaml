@@ -29,7 +29,7 @@ languages:
 
 params:
   env: production  # Enables Google Analytics, OpenGraph, Twitter Cards, and Schema.
-  description: "This is my place to share personal passions and projects"
+  description: "Brandon Baldassi — medical imaging research, motorsports and athletics. Thunder Bay, Ontario."
   author: "Brandon Baldassi"
   customCSS: 
     - "/assets/css/extended/custom.css"
@@ -46,7 +46,7 @@ params:
   ShowPageNums: true
   ShowToc: false
   noindex: false
-  images: ["/images/"]
+  images: ["/images/share-preview.jpg"]
   defaults:
     content: markdown   
   menu:

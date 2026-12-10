@@ -6,6 +6,7 @@ showDate: false
 showReadingTime: false
 showAuthor: false
 hideMeta: true
+images: ["/images/physical-graffiti/pg-000.jpg"]
 _build:
   render: always
   list: never
