@@ -30,7 +30,7 @@ cascade:
 </div>
 
 <div class="cta-row">
-  <a class="cta-button" href="https://www.researchgate.net/scientific-contributions/Brandon-Baldassi-2225578782" target="_blank">All publications on ResearchGate →</a>
+  <a class="cta-button" href="https://www.researchgate.net/scientific-contributions/Brandon-Baldassi-2225578782" target="_blank">All publications on ResearchGate&nbsp;→</a>
 </div>
 
 <details class="more">
