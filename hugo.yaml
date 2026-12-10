@@ -50,7 +50,7 @@ params:
   defaults:
     content: markdown   
   menu:
-    showChild: true
+    showChild: false
     collapseDepth: 2
   showDate: false
   showReadingTime: false
@@ -82,39 +82,15 @@ menu:
       weight: 5
       identifier: research
 
-    - name: Publications
-      url: /research/publications/
-      weight: 1
-      parent: research
-      identifier: publications
-
     - name: Motorsports
       url: /motorsports/
       weight: 6
       identifier: motorsports
 
-    - name: Development 
-      url: /motorsports/dev/
-      weight: 3
-      parent: motorsports
-      identifier: dev
-
-    - name: Racing
-      url: /motorsports/racing/
-      weight: 4
-      parent: motorsports
-      identifier: racing
-
     - name: Athletics
       url: /athletics/
       weight: 7
       identifier: athletics
-
-    - name: Barwork
-      url: https://www.barwork.ca/
-      weight: 7
-      parent: athletics
-      identifier: barwork
 
     - name: Contact
       url: /contact/

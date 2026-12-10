@@ -1,21 +1,49 @@
 ---
 title: "Research"
-layout: "list"
-summary: "Welcome to the research section. Here you'll find a list of my latest publications and other research-related works."
+layout: "single"
+summary: "Building the future of nuclear medical imaging."
+showDate: false
+showReadingTime: false
+showAuthor: false
+hideMeta: true
+_build:
+  render: always
+  list: always
+cascade:
+  _build:
+    render: never
+    list: never
 ---
 
-<div class="wrap">
-        <div class="image-content">
-          <img src="/images/research.png" alt="Research Image">
-        </div>
-    </div>
-    <div class="text-content">
-        <!-- <h2>Research Title</h2> -->
-        <p>My passion and curiosity for physics and medicine is focused in <em>medical imaging</em>, where I work on advancing <a href="https://cancer.ca/en/treatments/tests-and-procedures/positron-emission-tomography-pet-scan" target="_blank"> <b><em>Positron Emission Tomography (PET) </em></b></a> to address shortcomings in current technologies and improve patient outcomes. My research spans the development of novel <b><em>PET imaging systems, solid-state imaging sensors,</b></em> and <b><em>advanced reconstruction algorithms</b></em> for clinical applications.</p>
-        <p>
-        I am particularily proud of my role in the development and commercialization of the <a href="https://www.radialis.com" target="_blank">Radialis PET Imager</a>, a breakthrough organ-targeted PET device that delivers <em><b>best-in-class performance</em></b> and is used for the detection and management of diseases ranging from <em><b>breast cancer</em></b> to <em><b>Alzheimer's</em></b>.</p> 
-        <p>
-        Beyond this, I have extensive experience in regulatory compliance (FDA, Health Canada) and in building and maintaining medical device quality management systems (ISO 13485:2016, MDSAP), ensuring that innovation exceeds the highest standards of safety and effectiveness.
-        If you're interested in learning more about my work, please explore some of my publications below, <a href="https://www.researchgate.net/scientific-contributions/Brandon-Baldassi-2225578782" target="_blank">on this index</a>, <a href="/contact"> or by reaching out to me directly</a>.</p>
-  </div>  
+<img src="/images/research.png" alt="Brandon in the PET lab" style="width:100%;border-radius:12px;">
+
+<div class="hero-line">Building the future of nuclear medical imaging</div>
+<div class="hero-sub">Low-dose, high-precision, organ-targeted PET.</div>
+
+<div class="section-label">Selected publications</div>
+
+<div class="papers">
+<a class="paper-card" href="https://doi.org/10.3389/fonc.2026.1880803" target="_blank"><div class="meta">2026 · Frontiers in Oncology</div><div class="title">Modelling image quality over extended ¹⁸F-FDG uptake times for low-dose PEM</div><div class="blurb">Waiting a little longer before scanning noticeably sharpens low-dose breast images.</div><div class="go">Read the paper →</div></a>
+<a class="paper-card" href="https://doi.org/10.1002/mp.17606" target="_blank"><div class="meta">2024 · Medical Physics</div><div class="title">Multi-angle acquisition and 3D composite reconstruction for organ-targeted PET</div><div class="blurb">Imaging from several angles turns a two-panel camera into a true 3D imager.</div><div class="go">Read the paper →</div></a>
+<a class="paper-card" href="https://doi.org/10.3389/fonc.2024.1405404" target="_blank"><div class="meta">2024 · Frontiers in Oncology</div><div class="title">Low-dose PEM for avoiding unneeded procedures after equivocal breast MRI</div><div class="blurb">A case where low-dose breast PET correctly pointed to benign tissue.</div><div class="go">Read the paper →</div></a>
+<a class="paper-card" href="https://doi.org/10.3389/fonc.2024.1268991" target="_blank"><div class="meta">2024 · Frontiers in Oncology · First author</div><div class="title">Image quality evaluation for a clinical organ-targeted PET camera</div><div class="blurb">How accurately the Radialis camera images tumours down to about 5 mm.</div><div class="go">Read the paper →</div></a>
 </div>
+
+<div class="cta-row">
+  <a class="cta-button" href="https://www.researchgate.net/scientific-contributions/Brandon-Baldassi-2225578782" target="_blank">All publications on ResearchGate →</a>
+</div>
+
+<details class="more">
+<summary>More about my work</summary>
+
+PET scans let doctors see what's happening inside the body at the level of metabolism — where cells are unusually active, as many cancers are. Conventional whole-body scanners are large and use a relatively high radiation dose, so my work focuses on smaller, organ-targeted systems that can image at a fraction of that dose.
+
+My research spans the development of novel <b>PET imaging systems, solid-state imaging sensors,</b> and <b>advanced reconstruction algorithms</b> for clinical applications. I'm particularly proud of my role in the development and commercialization of the <a href="https://www.radialis.com" target="_blank">Radialis PET Imager</a>, an organ-targeted PET device used for the detection and management of diseases ranging from breast cancer to Alzheimer's.
+
+I also have extensive experience in regulatory compliance (FDA, Health Canada) and in building and maintaining medical device quality management systems (ISO 13485:2016, MDSAP).
+
+Earlier, at McMaster University, I worked on a drone-mounted system for locating radioactive contamination and on characterizing CZT semiconductor detectors for advanced CT.
+
+</details>
+
+<div class="cta-row"><a class="cta-button secondary" href="/contact/">Get in touch</a></div>

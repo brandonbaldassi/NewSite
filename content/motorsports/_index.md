@@ -1,54 +1,45 @@
 ---
 title: "Motorsports"
-description: "As in physics, I apply the same rigorous, transparent, scientific approach to motorsports"
 layout: "single"
-Cover: 
-  Image: /images/DSC07909.jpg
+summary: "Scientist by day. Stick-shift racer by night."
 showDate: false
 showReadingTime: false
 showAuthor: false
 hideMeta: true
+_build:
+  render: always
+  list: always
+cascade:
+  _build:
+    render: never
+    list: never
 ---
 
+<img src="/images/DSC07909.jpg" alt="Nova at night" style="width:100%;border-radius:12px;">
 
-<div style="text-align: center; margin: 3rem 0 2rem 0;">
-<h3 style="margin: 0;">Design • Engineering • Fabrication • Competition</h3>
+<div class="hero-line">Scientist by day.<br>Stick-shift racer by night.</div>
+
+<div class="chips"><span class="chip">Designed</span><span class="chip">Machined</span><span class="chip">Built</span><span class="chip">Driven</span><span class="chip">H-pattern only</span></div>
+
+<div class="section-label">The garage</div>
+
+<div class="tcard"><div class="photo" style="background-image:url('/images/IMG_9572.jpeg')"><span class="badge">Street car</span><div class="name"><b>Physical Graffiti</b><span>1970 Chevy Nova</span></div></div><div class="stats"><div class="stat "><small>Engine</small><div>Twin-turbo LS</div></div><div class="stat "><small>Fuel</small><div>Methanol</div></div><div class="stat "><small>Trans</small><div>4-speed dog box</div></div><div class="stat "><small>Weight</small><div><span class="tbd">to fill</span></div></div><div class="stat wide highlight"><small>807 Street Car Record</small><div>8.640 @ 160.33 mph</div></div></div><div class="foot"><a href="https://youtu.be/A46h7Ks5IqY" target="_blank">Watch the build →</a></div></div>
+<div class="tcard"><div class="photo" style="background-image:url('/images/cropped_crush.png')"><span class="badge">In progress</span><div class="name"><b>CRUSH</b><span>1969 Chevy Nova · Outlaw Stick Shift</span></div></div><div class="stats"><div class="stat "><small>Engine</small><div>Billet SBC</div></div><div class="stat "><small>Power adder</small><div>Nitrous</div></div><div class="stat "><small>Trans</small><div><span class="tbd">to fill</span></div></div><div class="stat "><small>Target</small><div><span class="tbd">to fill</span></div></div><div class="stat wide"><small>Best ET</small><div><span class="tbd">to fill</span></div></div></div><div class="foot"><a href="https://youtu.be/311_VU5GYP0" target="_blank">Watch →</a></div></div>
+<div class="tcard"><div class="photo" style="background-image:url('/images/thumbnail.jpg')"><span class="badge">In progress</span><div class="name"><b>Volvo Wagon</b><span>Volvo · rendering coming</span></div></div><div class="stats"><div class="stat "><small>Engine</small><div>Twin-turbo V8</div></div><div class="stat "><small>Trans</small><div>8HP automatic</div></div><div class="stat wide"><small>Purpose</small><div><span class="tbd">to fill</span></div></div></div><div class="foot">Rendering to come</div></div>
+<div class="tcard"><div class="photo" style="background-image:url('/images/nova_cutaway.png')"><span class="badge">R&amp;D</span><div class="name"><b>Parts &amp; R&amp;D</b><span>Designed and machined in my shop</span></div></div><div class="stats"><div class="stat "><small>Shift-cut handle</small><div>Force-sensing</div></div><div class="stat "><small>Trigger collar</small><div>Driveshaft speed</div></div><div class="stat wide"><small>Built with</small><div>CAD · CNC · test data</div></div></div><div class="foot">More soon</div></div>
+
+<div class="cta-row">
+  <a class="cta-button" href="https://www.youtube.com/@brandonbaldassi6381" target="_blank">Watch on YouTube →</a>
+  <a class="cta-button" href="https://www.instagram.com/brandonbaldassi/" target="_blank">Follow on Instagram →</a>
 </div>
 
-The world needs passionate, curious people who are excited to innovate and create meaningful change. Motorsports allows me to express these qualities with a science-based approach to designing, building, testing and racing cool cars. I share this journey to bridge motorsports with STEM and inspire others to tackle challenges with curiosity, creativity, and resilience. 
+<details class="more">
+<summary>The story</summary>
 
-Whether you're a fellow enthusiast, an aspiring builder, or a brand looking for authentic validation and impact, I believe in building a community where practical skills fuel personal growth and open doors to possibilities on and beyond the racetrack. 
+I do all of it myself: the analysis, the design and engineering, the fabrication and machining, the wiring and tuning, and the driving. I do it because I love to learn, to measure, and to make things better one experiment at a time — and every car I build is shifted by hand.
 
-![image](/images/physical008.png)
+I document the whole process honestly, the experiments that work and the ones that don't, so anyone curious can learn along with me.
 
-### Current Projects
-- ***Physical Graffitti*** - [1970 Chevy Nova – Twin Turbo LS7 Stick-Shift Street Car](https://youtu.be/A46h7Ks5IqY)  
-- ***CRUSH*** - [1969 Chevy Nova - Nitrous Small Block 25.2 Race Car](https://youtu.be/311_VU5GYP0)  
-- *Coming soon* - Volvo Wagon - Twin Turbo LT Swap Touring Car
+</details>
 
-![image](/images/cropped_crushshirt.png)
-
-### The Journey
-I document the entire process through genuine, exciting, and educational videos. [See more on my channel](https://www.youtube.com/channel/UCr3TNyhHRFLHC-NeJglzLHQ) or check one out below. 
-<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; margin-bottom: 20px;">
-  <iframe src="https://www.youtube.com/embed/B3u2cs-_rcw"
-          style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;"
-          allowfullscreen="" title="YouTube Video"></iframe>
-</div>
-
-<div style="text-align: center; margin: 3rem 0 2rem 0;">
-<h3 style="margin: 0;">How can we work together?</h3>
-</div>
-
-***[Please contact me](/contact/)*** about product testing, technical collaboration, or sponsorship opportunities that align with my science-first approach to motorsports.
-
- 
-
----
-
-![Image](/images/thumbnail.jpg)
-
-<!--
-**Race Program**  
-DKX Discrete Kinetics
--->
+<div class="cta-row"><a class="cta-button secondary" href="/contact/">Let's work together</a></div>
