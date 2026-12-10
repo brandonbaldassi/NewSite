@@ -778,3 +778,5 @@ blockquote.quote cite { display: block; font-style: normal; font-size: .85em; op
 .tcard .photo .nav:hover { background: rgba(0,0,0,.7); }
 .tcard .slides.nudge img { animation: pg-nudge 1.1s ease-in-out 1; }
 @keyframes pg-nudge { 0%, 100% { transform: none; } 45% { transform: translateX(-16%); } }
+.tcard.hero.wide .photo .name { background: none; }
+.tcard.hero.wide .photo .name b { opacity: .72; font-weight: 600; text-shadow: 0 1px 12px rgba(0,0,0,.6); }
