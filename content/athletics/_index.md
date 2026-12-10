@@ -14,9 +14,9 @@ cascade:
     list: never
 ---
 
-<div class="hero-line">Health and performance</div>
+<div class="hero-line">Solving athletic problems</div>
 
-My passion for health and performance is centred on helping people solve their athletic problems and become more capable and resilient through training. It began with resolving my own injuries and levelling up my performance, and became a lifelong habit of learning, training and sharing knowledge. My coaching focuses on education: performance, injury prevention and recovery, and training for life.
+My passion for health and performance is centred on helping people solve their athletic problems and become more capable and resilient through training. My coaching focuses on education: performance, injury prevention and recovery, and training for life.
 
 <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; margin-bottom: 20px;">
   <iframe src="https://www.youtube.com/embed/v0XDF9KyZ08?si=DCx8YejoZwBriOc2"
