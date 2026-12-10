@@ -17,6 +17,8 @@ cascade:
 
 <img src="/images/DSC07909.jpg" alt="Nova at night" style="width:100%;border-radius:12px;">
 
+<div class="hero-line">Physics and engineering mapped onto motorsports.</div>
+
 <div class="chips"><span class="chip">Designed</span><span class="chip">Machined</span><span class="chip">Built</span><span class="chip">Driven</span><span class="chip">H-pattern only</span></div>
 
 <div class="section-label">The garage</div>
