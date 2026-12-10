@@ -27,7 +27,7 @@ cascade:
 <div class="tcard"><div class="photo swipe"><div class="slides"><img src="/images/L1005525.png" alt="Working on an engine in the shop" loading="lazy"></div><div class="name"><b>R&amp;D</b><span>Design · Prototype · Test · Analyze</span></div></div></div>
 
 <div class="cta-row">
-  <a class="cta-button" href="https://www.youtube.com/@brandonbaldassi6381" target="_blank">Watch on YouTube →</a>
+  <a class="cta-button" href="https://www.youtube.com/@brandonbaldassi" target="_blank">Watch on YouTube →</a>
   <a class="cta-button" href="https://www.instagram.com/brandonbaldassi/" target="_blank">Follow on Instagram →</a>
 </div>
 
