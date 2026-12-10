@@ -33,7 +33,7 @@ cascade:
 
 I never had a lightning-bolt moment — my interest in motorsports seeped in over time. Like many of us, it came from our parents' generation: my uncle's 1974 Vega, a pro-street weapon from the era of big tires, hood scoops and NOS, and my dad's 1968 Chevelle, a big-block four-speed street machine. Looking back, my cars today are rooted in those early examples.
 
-I love stick-shift racing for its unique challenges — leaving with your left leg and shifting with your right arm — and for how differently people solve the problems it poses, from tuning and driving to keeping parts alive and putting power down. What keeps me committed is the process: continued improvement, learning, and new experiences. My uncle taught me that life is for living, however you wish to do it.
+I love stick-shift racing for its unique challenges — leaving with your left leg and shifting with your right arm — and for how differently people solve the problems it poses, from tuning and driving to keeping parts alive and putting power down. What keeps me committed is the process: continued improvement, learning, and new experiences. My uncle taught me that life is for living, however you wish to do it. For me, that means following my passions — racing is one of them.
 
 </details>
 
