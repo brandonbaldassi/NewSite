@@ -751,3 +751,18 @@ a.home-card > * { position: relative; }
 a.home-card .kicker { font-size: .72em; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; opacity: .8; }
 a.home-card b { font-size: 1.35em; line-height: 1.2; margin: 4px 0 8px; }
 a.home-card .go { font-size: .9em; font-weight: 600; opacity: .9; }
+
+/* Physical Graffiti story page */
+.pg-hero { position: relative; margin: 0 0 1.5rem; border-radius: 16px; overflow: hidden; }
+.pg-hero img { display: block; width: 100%; margin: 0 !important; }
+.pg-hero-text { position: absolute; left: 0; right: 0; bottom: 0; padding: 30px 16px 14px; background: linear-gradient(transparent, rgba(0,0,0,.85)); color: #fff; font-size: .85em; line-height: 1.4; text-align: right; }
+.pg-hero-text span { display: block; opacity: .9; }
+.pg-full { margin: 0 0 12px; }
+.pg-full img, .pg-pair img { display: block; width: 100%; margin: 0 !important; border-radius: 12px; }
+.pg-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 0 0 12px; }
+.pg-pair img { aspect-ratio: 2 / 3; object-fit: cover; }
+.pg-text { margin: 2.2rem 0; font-size: 1.05em; line-height: 1.75; }
+.pg-text p { margin-bottom: 1.1em; }
+.pg-end { text-align: center; letter-spacing: .4em; text-transform: uppercase; opacity: .6; margin: 2.5rem 0 1rem; font-weight: 700; }
+blockquote.quote { border-left: 3px solid var(--border); margin: 0 0 1.2rem; padding: 4px 0 4px 14px; font-style: italic; }
+blockquote.quote cite { display: block; font-style: normal; font-size: .85em; opacity: .7; margin-top: 4px; }
