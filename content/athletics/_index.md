@@ -14,23 +14,12 @@ cascade:
     list: never
 ---
 
-<img src="/images/_DSF7906.png" alt="Coaching" style="width:100%;border-radius:12px;">
+<div class="tcard hero"><div class="photo" style="background-image:url('/images/_DSF7906.png')"><div class="name"><b>Solving athletic problems</b></div></div><div class="foot">My passion for health and performance is centred on helping people become more capable and resilient through training. My coaching focuses on education: performance, injury prevention and recovery, and training for life.</div></div>
 
-<div class="hero-line">Solving athletic problems</div>
+<div class="section-label">Background</div>
 
-My passion for health and performance is centred on helping people become more capable and resilient through training. My coaching focuses on education: performance, injury prevention and recovery, and training for life.
+<div class="tcard"><div class="stats"><div class="stat wide"><small>Sports</small><div>Olympic weightlifting · Hockey · Martial arts</div></div><div class="stat wide"><small>2015 · Co-founder</small><div><a href="https://www.instagram.com/mcmasterbarbell/?hl=en" target="_blank">McMaster Barbell Club</a></div><span class="sub">Growing strength sports in Ontario</span></div><div class="stat wide"><small>Thunder Bay · Founder</small><div>Barwork</div><span class="sub">Now training out of <a href="https://combineperformancegym.com" target="_blank">The Combine Gym</a></span></div></div></div>
 
-<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; margin-bottom: 20px;">
-  <iframe src="https://www.youtube.com/embed/v0XDF9KyZ08?si=DCx8YejoZwBriOc2"
-          style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;"
-          allowfullscreen="" title="YouTube Video"></iframe>
-</div>
+<div class="section-label">Watch</div>
 
-My background is in Olympic weightlifting, hockey and martial arts. In 2015, I co-founded [McMaster Barbell Club](https://www.instagram.com/mcmasterbarbell/?hl=en) to help grow strength sports in Ontario. In Thunder Bay, I founded **Barwork** and now train out of [The Combine Gym](https://combineperformancegym.com).
-
-<div style="text-align: center; margin-top: 2rem;">
-  <a href="https://combineperformancegym.com" target="_blank">
-    <img src="/images/combine.png" alt="The Combine Gym" style="width: 300px; max-width: 100%; border-radius: 8px; margin: auto;">
-  </a>
-</div>
-
+<div class="video-card"><iframe src="https://www.youtube.com/embed/v0XDF9KyZ08" allowfullscreen title="Coaching video"></iframe></div>
