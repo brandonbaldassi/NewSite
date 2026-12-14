@@ -6,10 +6,11 @@ showDate: false
 showReadingTime: false
 showAuthor: false
 hideMeta: true
+date: 2026-12-10
+topic: "Motorsports"
+thumb: "/images/physical-graffiti/pg-001.jpg"
+aliases: ["/motorsports/physical-graffiti/"]
 images: ["/images/physical-graffiti/pg-000.jpg"]
-_build:
-  render: always
-  list: never
 ---
 
 <div class="pg-hero"><img src="/images/physical-graffiti/pg-000.jpg" alt="Physical Graffiti, 1970 Chevy Nova at night"><div class="pg-hero-text"><span>Modern motorsports mapped onto classic architecture.</span><span>Three pedals, two turbos. An analytical approach to speed.</span></div></div>
@@ -58,4 +59,4 @@ _build:
 
 <p class="pg-credit">Photography by Evan — <a href="https://www.instagram.com/chasingrims/" target="_blank">@chasingrims</a></p>
 
-<div class="cta-row"><a class="cta-button secondary" href="/motorsports/">← Back to Motorsports</a></div>
+<div class="cta-row"><a class="cta-button secondary" href="/writing/">← All writing</a></div>

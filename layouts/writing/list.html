@@ -1,0 +1,15 @@
+{{ define "main" }}
+<header class="page-header">
+  <h1>{{ .Title }}</h1>
+</header>
+<div class="post-content writing-list">
+{{ range .Pages.ByDate.Reverse }}
+  <a class="home-card" href="{{ .RelPermalink }}" style="background-image:url('{{ .Params.thumb }}')">
+    <span class="kicker">{{ with .Params.topic }}{{ . }} · {{ end }}{{ .Date.Format "January 2006" }}</span>
+    <b>{{ .Title }}</b>
+    {{ with .Summary }}<span class="sum">{{ . | plainify }}</span>{{ end }}
+    <span class="go">Read →</span>
+  </a>
+{{ end }}
+</div>
+{{ end }}

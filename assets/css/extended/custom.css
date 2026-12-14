@@ -781,3 +781,18 @@ blockquote.quote cite { display: block; font-style: normal; font-size: .85em; op
 .tcard.hero.wide .photo .name { background: none; }
 .tcard.hero.wide .photo .name b { opacity: .72; font-weight: 600; text-shadow: 0 1px 12px rgba(0,0,0,.6); }
 .tcard.hero.wide .photo .name b { font-style: normal; font-weight: 600; font-size: .78em; letter-spacing: .22em; text-transform: uppercase; line-height: 1.5; }
+
+/* Writing */
+a.home-card .sum { font-size: .9em; opacity: .85; margin: -2px 0 8px; line-height: 1.4; }
+a.home-card.latest { aspect-ratio: 16 / 7; margin-top: 8px; }
+a.home-card.latest b { font-size: 1.15em; margin: 2px 0 6px; }
+.all-writing { text-align: center; font-size: .9em; margin: -4px 0 18px; opacity: .8; }
+a.home-card.latest, .writing-list a.home-card { background-position: center 62%; }
+@media (max-width: 520px) {
+  #menu li + li { margin-inline-start: 12px; }
+  #menu a { font-size: 14.5px; }
+}
+@media (max-width: 375px) {
+  #menu li + li { margin-inline-start: 9px; }
+  #menu a { font-size: 13.5px; }
+}

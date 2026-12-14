@@ -92,9 +92,14 @@ menu:
       weight: 7
       identifier: athletics
 
+    - name: Writing
+      url: /writing/
+      weight: 8
+      identifier: writing
+
     - name: Contact
       url: /contact/
-      weight: 8
+      weight: 9
 
 outputs:
   home:

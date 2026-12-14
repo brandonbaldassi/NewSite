@@ -45,5 +45,14 @@
     <span class="go">Explore →</span>
   </a>
 
+  {{ with first 1 (where .Site.RegularPages "Section" "writing").ByDate.Reverse }}{{ range . }}
+  <a class="home-card latest" href="{{ .RelPermalink }}" style="background-image:url('{{ .Params.thumb }}')">
+    <span class="kicker">Latest writing{{ with .Params.topic }} · {{ . }}{{ end }}</span>
+    <b>{{ .Title }}</b>
+    <span class="go">Read →</span>
+  </a>
+  <p class="all-writing"><a href="/writing/">All writing →</a></p>
+  {{ end }}{{ end }}
+
 </section>
 {{ end }}
