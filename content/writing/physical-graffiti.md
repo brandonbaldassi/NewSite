@@ -6,7 +6,7 @@ showDate: false
 showReadingTime: false
 showAuthor: false
 hideMeta: true
-date: 2026-12-10
+date: 2025-12-01
 topic: "Motorsports"
 thumb: "/images/physical-graffiti/pg-001.jpg"
 aliases: ["/motorsports/physical-graffiti/"]
