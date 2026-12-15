@@ -1,0 +1,16 @@
+{{- if hugo.IsProduction }}
+<script>
+/* Count clicks on links that leave the site (YouTube, Instagram, papers, etc.) */
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href]');
+  if (!a || a.host === location.host || !/^https?:/.test(a.protocol)) return;
+  if (!window.goatcounter || !window.goatcounter.count) return;
+  var label = (a.textContent || a.title || '').trim().replace(/\s+/g, ' ').slice(0, 60);
+  window.goatcounter.count({
+    path: 'outbound: ' + a.host + a.pathname,
+    title: label || a.host,
+    event: true
+  });
+});
+</script>
+{{- end }}
